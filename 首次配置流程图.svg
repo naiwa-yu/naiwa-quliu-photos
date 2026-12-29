@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1030" viewBox="0 0 720 1030">
+<rect width="720" height="100%" fill="#FFF8E1"/>
+<text x="360" y="52" text-anchor="middle" font-size="34" font-weight="bold" fill="#5D4037" font-family="sans-serif">奶蛙去留照片 · 首次配置流程</text>
+<rect x="160" y="80" width="400" height="64" rx="18" fill="#FFECB3" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="112" r="20" fill="#F9A825"/><text x="205" y="120" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">1</text>
+<text x="385" y="108" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">下载正式版</text>
+<text x="385" y="132" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">Release 附件</text>
+<path d="M360 144 L360 166" stroke="#F9A825" stroke-width="4"/><path d="M348 158 L360 172 L372 158" fill="#F9A825"/>
+<rect x="160" y="172" width="400" height="64" rx="18" fill="#FFF3C4" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="204" r="20" fill="#F9A825"/><text x="205" y="212" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">2</text>
+<text x="385" y="200" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">文件 App 打开</text>
+<text x="385" y="224" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">点开 .shortcut</text>
+<path d="M360 236 L360 258" stroke="#F9A825" stroke-width="4"/><path d="M348 250 L360 264 L372 250" fill="#F9A825"/>
+<rect x="160" y="264" width="400" height="64" rx="18" fill="#FFECB3" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="296" r="20" fill="#F9A825"/><text x="205" y="304" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">3</text>
+<text x="385" y="292" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">添加快捷指令</text>
+<text x="385" y="316" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">导入到快捷指令</text>
+<path d="M360 328 L360 350" stroke="#F9A825" stroke-width="4"/><path d="M348 342 L360 356 L372 342" fill="#F9A825"/>
+<rect x="160" y="356" width="400" height="64" rx="18" fill="#FFF3C4" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="388" r="20" fill="#F9A825"/><text x="205" y="396" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">4</text>
+<text x="385" y="384" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">首次运行</text>
+<text x="385" y="408" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">允许照片访问</text>
+<path d="M360 420 L360 442" stroke="#F9A825" stroke-width="4"/><path d="M348 434 L360 448 L372 434" fill="#F9A825"/>
+<rect x="160" y="448" width="400" height="64" rx="18" fill="#FFECB3" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="480" r="20" fill="#F9A825"/><text x="205" y="488" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">5</text>
+<text x="385" y="476" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">选张数</text>
+<text x="385" y="500" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">10/20/50/自定义</text>
+<path d="M360 512 L360 534" stroke="#F9A825" stroke-width="4"/><path d="M348 526 L360 540 L372 526" fill="#F9A825"/>
+<rect x="160" y="540" width="400" height="64" rx="18" fill="#FFF3C4" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="572" r="20" fill="#F9A825"/><text x="205" y="580" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">6</text>
+<text x="385" y="568" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">选类型</text>
+<text x="385" y="592" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">五类照片</text>
+<path d="M360 604 L360 626" stroke="#F9A825" stroke-width="4"/><path d="M348 618 L360 632 L372 618" fill="#F9A825"/>
+<rect x="160" y="632" width="400" height="64" rx="18" fill="#FFECB3" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="664" r="20" fill="#F9A825"/><text x="205" y="672" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">7</text>
+<text x="385" y="660" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">逐张选择</text>
+<text x="385" y="684" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">删除❌ / 保留✅</text>
+<path d="M360 696 L360 718" stroke="#F9A825" stroke-width="4"/><path d="M348 710 L360 724 L372 710" fill="#F9A825"/>
+<rect x="160" y="724" width="400" height="64" rx="18" fill="#FFF3C4" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="756" r="20" fill="#F9A825"/><text x="205" y="764" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">8</text>
+<text x="385" y="752" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">结束复查</text>
+<text x="385" y="776" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">勾选误判移出</text>
+<path d="M360 788 L360 810" stroke="#F9A825" stroke-width="4"/><path d="M348 802 L360 816 L372 802" fill="#F9A825"/>
+<rect x="160" y="816" width="400" height="64" rx="18" fill="#FFECB3" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="848" r="20" fill="#F9A825"/><text x="205" y="856" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">9</text>
+<text x="385" y="844" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">收尾</text>
+<text x="385" y="868" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">直接删 / 手动删</text>
+<path d="M360 880 L360 902" stroke="#F9A825" stroke-width="4"/><path d="M348 894 L360 908 L372 894" fill="#F9A825"/>
+<rect x="160" y="908" width="400" height="64" rx="18" fill="#FFF3C4" stroke="#F9A825" stroke-width="3"/>
+<circle cx="205" cy="940" r="20" fill="#F9A825"/><text x="205" y="948" text-anchor="middle" font-size="20" font-weight="bold" fill="white" font-family="sans-serif">10</text>
+<text x="385" y="936" text-anchor="middle" font-size="24" font-weight="bold" fill="#4E342E" font-family="sans-serif">再来一组 / 结束</text>
+<text x="385" y="960" text-anchor="middle" font-size="17" fill="#6D4C41" font-family="sans-serif">继续或完成</text>
+</svg>
