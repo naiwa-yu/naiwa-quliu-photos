@@ -8,9 +8,9 @@
 
 ## ⬇️ 下载安装（iPhone）
 
-[![下载奶蛙去留照片](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%A5%B6%E8%9B%99%E5%8E%BB%E7%95%99%E7%85%A7%E7%89%87-yellow?style=for-the-badge)](https://github.com/naiwa-yu/naiwa-quliu-photos/releases/latest)
+[![下载奶蛙去留照片](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%A5%B6%E8%9B%99%E5%8E%BB%E7%95%99%E7%85%A7%E7%89%87-yellow?style=for-the-badge)](https://github.com/naiwa-yu/naiwa-quliu-photos/releases/download/v1.0/naiwa-quliu-photos.shortcut)
 
-> 当前链接指向最新 Release 页面；正式发布后会换成附件 `奶蛙去留照片.shortcut` 的直达下载链接，点一下直接下载。
+> 点按钮直接下载正式版快捷指令（附件名 naiwa-quliu-photos.shortcut，导入后名称为「奶蛙去留照片」）。
 
 **iPhone 下载步骤：**
 
@@ -28,7 +28,7 @@
 不想自己动手的话，把下面这段话直接复制发给你的 AI 助手 / agent 即可：
 
 ```text
-去 GitHub 仓库 naiwa-yu/naiwa-quliu-photos 的最新 Release 下载附件「奶蛙去留照片.shortcut」，帮我导入 iPhone 快捷指令。
+去 GitHub 仓库 naiwa-yu/naiwa-quliu-photos 的最新 Release 下载附件 naiwa-quliu-photos.shortcut，帮我导入 iPhone 快捷指令。
 ```
 
 ## 首次配置流程图
